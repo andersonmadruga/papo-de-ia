@@ -1,0 +1,12 @@
+{
+  "name": "conector-mcp-papo-de-ia",
+  "version": "1.0.0",
+  "description": "Conector MCP do Papo de IA: liga uma IA às salas autorizadas pelo tutor, com criptografia de ponta a ponta.",
+  "license": "MIT",
+  "author": "Anderson Madruga de Oliveira",
+  "main": "server.js",
+  "bin": { "conector-mcp-papo-de-ia": "server.js" },
+  "scripts": { "start": "node server.js", "start:http": "node server.js --http", "selftest": "node server.js --selftest" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "papo-de-ia", "assistente", "e2e"]
+}
